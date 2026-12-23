@@ -1,0 +1,10 @@
+{
+  "lab_id": "LAB04",
+  "topic_id": "Clustering",
+  "official_chapter_id": 4,
+  "dataset_version": "1",
+  "sha256": {
+    "points.csv": "3ae0d6b3c37032d0e8c184202196e45e9269b5a9e8277c4d8418e5eaf4d37df8",
+    "rfm.csv": "b397fb2f9f1592c284106ef7ea95fa45b0855d7afc9cfb796e15636580db3f54"
+  }
+}
